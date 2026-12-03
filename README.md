@@ -3,9 +3,10 @@
 Classifying Northern Territory fire regimes from satellite burnt-area mapping, gridded
 weather and satellite greenness, and forecasting the 2026 season.
 
-Built for **PRT565 Machine Learning, Artificial Intelligence and Algorithms**,
-Assessments 3 and 4, Charles Darwin University (Darwin, Danala campus). Group 85: Harsh
-Rastogi (project lead, student ID 386401), Saira Zafar and Tharushi Wimalachandra.
+Built by Harsh Rastogi (student ID 386401) for **PRT565 Machine Learning, Artificial
+Intelligence and Algorithms**, Charles Darwin University (Darwin, Danala campus). The
+code, models and live site are my own work. The Assessment 3 presentation and the
+Assessment 4 report were group work with Saira Zafar and Tharushi Wimalachandra.
 
 - Live site: https://pyrantis.harshlabs.workers.dev
 - Recorded presentation: https://youtu.be/c_0yCsdZX2U
