@@ -42,8 +42,8 @@ ACCENT = RGBColor(0xA8, 0x3A, 0x0C)
 MUTED = RGBColor(0x5F, 0x68, 0x6D)
 
 MEMBERS = [("Harsh Rastogi", "386401", "Project lead"),
-           ("Saira Zafar", "407193", ""),
-           ("Tharushi Wimalachandra", "387594", "")]
+           ("Saira Zafar", "", ""),
+           ("Tharushi Wimalachandra", "", "")]
 
 REFERENCES = [
     "Bergstra, J., & Bengio, Y. (2012). Random search for hyper-parameter optimization. *Journal of Machine Learning Research, 13*, 281–305.",
@@ -416,7 +416,7 @@ def cover(doc) -> None:
     t.autofit = False
     set_cell_margins(t, 50, 50, 0, 60)
     info = [("Group", "Group 85"),
-            ("Members", "\n".join(f"{n} ({i})" for n, i, _ in MEMBERS)),
+            ("Members", "\n".join(f"{n} ({i})" if i else n for n, i, _ in MEMBERS)),
             ("Project lead", "Harsh Rastogi"),
             ("Campus", "Darwin (Danala) Campus"),
             ("Lecturer", "Dr Asif Karim"),
@@ -493,8 +493,8 @@ def build() -> None:
         counts[who] += sum(words(l.lstrip("- ")) for l in b.splitlines())
     seg_text = {
         "Harsh Rastogi (386401)": "Group information and project title; problem description and motivation; dataset description; results obtained and overall understanding, including the 2026 forecast, ethics and limitations (Sections 1–3 and 7)",
-        "Saira Zafar (407193)": "Dataset analysis with charts and what each one showed; feature transformation, preprocessing, feature engineering and feature selection; k-means analysis (Section 4)",
-        "Tharushi Wimalachandra (387594)": "Choice and description of the six algorithms and the baselines; description of key steps (split, class weights, early stopping, tuning); overview of model evaluation measures (Sections 5 and 6)",
+        "Saira Zafar": "Dataset analysis with charts and what each one showed; feature transformation, preprocessing, feature engineering and feature selection; k-means analysis (Section 4)",
+        "Tharushi Wimalachandra": "Choice and description of the six algorithms and the baselines; description of key steps (split, class weights, early stopping, tuning); overview of model evaluation measures (Sections 5 and 6)",
     }
     doc = Document()
     sec = doc.sections[0]

@@ -438,8 +438,8 @@ def build():
     rows = [["Unit", "PRT565 Machine Learning, Artificial Intelligence and Algorithms"],
             ["Assessment", "Assessment 3 — presentation"],
             ["Group", "Group 85"],
-            ["Presenters", "Harsh Rastogi (386401), Saira Zafar (407193), "
-                           "Tharushi Wimalachandra (387594)"],
+            ["Presenters", "Harsh Rastogi (386401), Saira Zafar, "
+                           "Tharushi Wimalachandra"],
             ["Slides", "25, every one covered below. Slide 25 is the second half of the "
                        "reference list and has no speech."],
             ["Total running time", f"About {TOTAL/60:.1f} minutes including slide "

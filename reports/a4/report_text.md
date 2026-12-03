@@ -4,7 +4,7 @@
 
 ## 1.1 Group 85
 
-Group 85 has three members, all enrolled at the Darwin (Danala) campus: Harsh Rastogi (386401), who led the project, Saira Zafar (407193) and Tharushi Wimalachandra (387594). The table on page 2 shows who wrote each part of this report and how many words each part holds.
+Group 85 has three members, all enrolled at the Darwin (Danala) campus: Harsh Rastogi (386401), who led the project, Saira Zafar and Tharushi Wimalachandra. The table on page 2 shows who wrote each part of this report and how many words each part holds.
 
 ## 1.2 Project title
 
@@ -68,7 +68,7 @@ Figure 1 is the reason the label has two fire classes. Burning does not spread e
 
 Figure 2 combines three variables: year, season and rainfall. The late share swings far more than the early share. In the driest years late fire covered 3.7% of the Territory (2020), and in the wettest it covered 46.5% (2011). Early fire stayed between 6% and 22% throughout. Across 2005 to 2025 the correlation between wet-season rainfall and the late share in the same year is 0.79, while for the early share it is 0.09. Our reading is that early fire is mostly lit by people, every year, whatever the rain did. Late fire depends on how much grass the wet season grew. The big late years, 2011 after the 2010–11 La Niña and 2023 after a wet 2022–23, each follow one of the wettest wet seasons in the record. This chart told us that rainfall features would matter before any model had been trained. Section 4 takes the analysis further, from where fire happens to how the inputs relate to each other.
 
-@part Saira Zafar (407193) | Section 4
+@part Saira Zafar | Section 4
 
 # 4. Dataset analysis, feature selection, transformation, preprocessing and engineering
 
@@ -140,7 +140,7 @@ Features were selected by experiment, following the Week 7 advice to combine dom
 
 The tests in tests/test_no_leakage.py check the pipeline for the leakage Week 3 warned about. One rebuilds sampled features from the raw labels and compares them. The other shuffles one year's labels, rebuilds every feature and confirms that no feature for that year changes, which a feature secretly reading the target year would fail.
 
-@part Tharushi Wimalachandra (387594) | Sections 5 and 6
+@part Tharushi Wimalachandra | Sections 5 and 6
 
 # 5. Choice and description of the algorithms
 
