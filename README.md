@@ -5,7 +5,7 @@ weather and satellite greenness, and forecasting the 2026 season.
 
 Built for **PRT565 Machine Learning, Artificial Intelligence and Algorithms**,
 Assessments 3 and 4, Charles Darwin University (Darwin, Danala campus). Group 85: Harsh
-Rastogi (386401), Saira Zafar (407193), Tharushi Wimalachandra (387594).
+Rastogi (project lead, student ID 386401), Saira Zafar and Tharushi Wimalachandra.
 
 - Live site: https://pyrantis.harshlabs.workers.dev
 - Recorded presentation: https://youtu.be/c_0yCsdZX2U
